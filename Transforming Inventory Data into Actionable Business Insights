@@ -1,0 +1,95 @@
+INVENTORY ANALYTICS DASHBOARD
+
+Transforming Inventory Data into Actionable Business Insights
+
+1. Project Overview
+
+The Inventory Analytics Dashboard is an interactive data analytics project developed using Microsoft Excel. It provides a comprehensive overview of inventory performance, stock availability, purchasing activities, sales trends, supplier performance, and warehouse distribution.
+
+The project demonstrates how raw inventory data can be transformed into meaningful business insights that support effective inventory management and operational decision-making.
+
+2. Project Objectives
+
+The main objectives of this project are to:
+
+- Monitor total inventory value and stock quantity.
+- Identify low-stock and out-of-stock products.
+- Analyse monthly sales and purchase trends.
+- Evaluate inventory value across product categories.
+- Monitor inventory turnover.
+- Compare purchasing activities across suppliers.
+- Analyse stock distribution across warehouses.
+- Support data-driven inventory management decisions.
+
+3. Tools Used
+
+- Microsoft Excel
+- PivotTables
+- Excel Charts
+- Data Cleaning and Preparation
+- Interactive Slicers
+- Data Visualization
+- KPI Analysis
+
+4. Dashboard KPIs
+
+The dashboard tracks six major performance indicators:
+
+| KPI | Value |
+|---|---:|
+| Inventory Value | ₹128,081.2K |
+| Total Stock Quantity | 63,128 |
+| Low Stock Items | 43 |
+| Total Sales Value | ₹15,956.0K |
+| Total Purchase Value | ₹17,883.6K |
+| Average Unit Price | ₹2.0K |
+
+5. Dashboard Analysis
+
+The project contains the following analytical sections:
+
+1. Monthly Sales vs Purchase Trend
+2. Inventory Value by Category
+3. Top 10 Products Above Reorder Level
+4. Inventory Turnover by Category
+5. Stock Status Breakdown
+6. Purchase Value by Suppliers
+7. Stock Quantity by Warehouse
+
+6. Key Findings
+
+- 114 products are recorded as out of stock.
+- 43 products are classified as low stock.
+- Electronics has the highest inventory value.
+- HYD Hub has the highest stock quantity among the six warehouses.
+- Global Supplies has the highest displayed purchase value.
+- Total purchase value exceeds total sales value.
+
+7. Business Recommendations
+
+Based on the dashboard findings, the following actions are recommended:
+
+- Prioritise replenishment of out-of-stock products.
+- Monitor low-stock products to prevent shortages.
+- Investigate slow-moving inventory.
+- Evaluate stock distribution across warehouses.
+- Monitor supplier performance and purchasing expenditure.
+- Use sales trends to improve inventory planning.
+
+8. Business Value
+
+This dashboard helps management monitor inventory performance, identify operational challenges, evaluate purchasing activities, and make informed decisions.
+
+It demonstrates the practical application of data analytics in solving real-world inventory management problems.
+
+9. Project Date
+
+15 May 2026
+
+10. Author
+
+Ephraim-dataset
+
+Aspiring Data Analyst | Excel | Power BI | Data Visualization
+
+"Let's connect and collaborate on data-driven projects."
